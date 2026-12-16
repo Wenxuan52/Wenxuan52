@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="36" role="img" aria-label="Personal site">
-  <title>Personal site</title>
-  <style>text{fill:#1f2328;font:500 14px 'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:-.25px}</style>
-  <rect x=".5" y=".5" width="99%" style="width:calc(100% - 1px)" height="35" rx="18" fill="none" stroke="#d1d9e0"/>
-  <svg x="50%" overflow="visible">
-   <g transform="translate(-50.5 9.5)"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="#1f2328" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7.8"/><ellipse cx="10" cy="10" rx="3.4" ry="7.8"/><path d="M2.4 10h15.2"/><circle cx="13.4" cy="10" r="1.6" fill="#5953d6" stroke="none"/></svg></g>
-   <text x="-26.5" y="22.8">Personal site</text>
-  </svg>
-</svg>
